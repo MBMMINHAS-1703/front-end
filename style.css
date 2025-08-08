@@ -1,0 +1,33 @@
+/* General Section Styling */
+.section {
+    padding: 60px 0;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(-20px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
+  .animate-fade {
+    animation: fadeIn 0.8s ease forwards;
+  }
+  
+  .animate-slide {
+    animation: slideIn 0.8s ease forwards;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 767px) {
+    h1, h2 {
+      font-size: 1.8rem;
+    }
+    .section {
+      padding: 40px 0;
+    }
+  
+  }
